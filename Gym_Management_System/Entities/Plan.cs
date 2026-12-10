@@ -8,5 +8,10 @@
         public int DurationDays { get; set; } = default!;
         public bool IsActive { get; set; } = default!;
 
+        #region Relationships
+
+        public ICollection<Membership> Memberships { get; set; } = new HashSet<Membership>();
+        #endregion
+
     }
 }

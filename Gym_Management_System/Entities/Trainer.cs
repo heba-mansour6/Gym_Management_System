@@ -6,6 +6,12 @@ namespace Gym_Management_System.Entities
     {
         public DateTime Hiredate { get; set; } = default!;
         public Specialities Speciality { get; set; } = default!;
+
+        #region Relationships
+        public ICollection<Session> TrainerSession { get; set; } = new HashSet<Session>();
+
+        #endregion
+
     }
 }
 

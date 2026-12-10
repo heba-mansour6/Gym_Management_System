@@ -4,6 +4,12 @@
     {
         public string? photo { get; set; } = default!;
 
-        
+
+        #region Relationships
+
+        public ICollection<Membership> MemberSubscriptions { get; set; } = new HashSet<Membership>();
+
+        #endregion
+
     }
 }
