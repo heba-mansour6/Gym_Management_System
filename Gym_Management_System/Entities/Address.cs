@@ -1,5 +1,8 @@
-﻿namespace Gym_Management_System.Entities
+﻿using Microsoft.EntityFrameworkCore;
+
+namespace Gym_Management_System.Entities
 {
+    [Owned]
     public class Address
     {
         public string Street { get; set; } = default!;

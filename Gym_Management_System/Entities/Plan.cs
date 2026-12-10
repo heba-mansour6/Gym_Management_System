@@ -10,7 +10,7 @@
 
         #region Relationships
 
-        public ICollection<Membership> Memberships { get; set; } = new HashSet<Membership>();
+        public ICollection<Membership> PlanSubscriptions{ get; set; } = new HashSet<Membership>();
         #endregion
 
     }
