@@ -10,7 +10,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 namespace Gym_Management_System.Migrations
 {
-    [DbContext(typeof(GymDbContext))]
+    [DbContext(typeof(_GymDbContext))]
     partial class GymDbContextModelSnapshot : ModelSnapshot
     {
         protected override void BuildModel(ModelBuilder modelBuilder)

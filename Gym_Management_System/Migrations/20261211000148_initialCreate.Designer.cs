@@ -11,7 +11,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 namespace Gym_Management_System.Migrations
 {
-    [DbContext(typeof(GymDbContext))]
+    [DbContext(typeof(_GymDbContext))]
     [Migration("20261211000148_initialCreate")]
     partial class initialCreate
     {
